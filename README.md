@@ -70,7 +70,7 @@
 
 ---
 
-### 🌟 Featured Project
+### 🌟 Featured Projects
 
 #### 💬 [TradChat v3 — Real-Time Social & Chat Platform](https://github.com/MiguelWJerome/Tradchat-3)
 *Founder, Lead Developer & Platform Administrator (2021 – Present)*
@@ -78,6 +78,11 @@
 - **Concurrency & Reliability**: Multi-threaded request & WebSocket handling ensuring parallel non-blocking message delivery under active multi-user load (150+ users).
 - **Features & Safety**: Bi-directional live messaging, curfew locks, parental controls, dynamic CSS theming, admin suite with strike logs and room moderation, automated SMTP password recovery, and IP geolocation.
 - **Team Leadership**: Led a 6–7 person volunteer design and development team through a complete v3 platform rebuild from concept wireframes to production deployment.
+
+#### ⚓ [Captain Sonar — Multiplayer Submarine Battle Game](https://github.com/MiguelWJerome/Captain-Sonar)
+*Lead Game & Engine Developer*
+- **Real-Time Simulation**: 3,500+ line multiplayer submarine tactical combat engine built with Python, Pyglet, and low-latency TCP sockets.
+- **Custom Tooling & Audio**: Dynamic coordinate matrix loader for 15+ real-world maps, custom visual node mapper (`map_editor.py`), and real-time spatial sound pipeline.
 
 ---
 
