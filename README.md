@@ -3,7 +3,7 @@
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=MiguelWJerome&label=Profile%20Views&color=4f46e5&style=flat-square" alt="Profile Views" />
   <a href="mailto:miguelwjerome@gmail.com"><img src="https://img.shields.io/badge/Email-miguelwjerome%40gmail.com-EA4335?style=flat-square&logo=gmail" alt="Email" /></a>
-  <a href="https://linkedin.com/in/michael-caggeso"><img src="https://img.shields.io/badge/LinkedIn-Michael%20Caggeso-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/michael-caggeso-5643823a9/"><img src="https://img.shields.io/badge/LinkedIn-Michael%20Caggeso-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/Location-Fairfield%20Township%2C%20OH-4479A1?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
   <img src="https://img.shields.io/badge/Status-Seeking%20AI%20%26%20SWE%20Internships-success?style=flat-square" alt="Status" />
 </p>
@@ -70,17 +70,8 @@ Hi, I’m Michael Caggeso, a graduate computer science student and software deve
 
 ---
 
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MiguelWJerome&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MiguelWJerome&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="49%" />
-</p>
-
----
-
 ## 📬 Contact & Connect
 
 - **Email:** [miguelwjerome@gmail.com](mailto:miguelwjerome@gmail.com)
-- **LinkedIn:** [linkedin.com/in/michael-caggeso](https://www.linkedin.com/in/michael-caggeso)
+- **LinkedIn:** [linkedin.com/in/michael-caggeso-5643823a9](https://www.linkedin.com/in/michael-caggeso-5643823a9/)
 - **GitHub:** [github.com/MiguelWJerome](https://github.com/MiguelWJerome)
