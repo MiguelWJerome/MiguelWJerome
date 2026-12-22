@@ -1,5 +1,7 @@
 # Michael Caggeso
 
+![Profile Views](https://komarev.com/ghpvc/?username=MiguelWJerome&label=Profile%20Views&color=4f46e5&style=flat-square)
+
 [miguelwjerome@gmail.com](mailto:miguelwjerome@gmail.com) · [LinkedIn](https://www.linkedin.com/in/michael-caggeso-5643823a9/) · [GitHub](https://github.com/MiguelWJerome)
 
 I am a student in Western Governors University's (WGU) accelerated B.S. to M.S. Computer Science program (AI/ML specialization), working full-time as a Home Depot Garden Associate while finishing my degree.
